@@ -143,6 +143,20 @@ a.sidebar-nav-item:focus {
 
 
 /*
+ * Footer
+ */
+
+.site-footer {
+  clear: both;
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+  color: #767676;
+  font-size: .8rem;
+}
+
+
+/*
  * Reverse layout
  *
  * Flip the orientation of the page by placing the `.sidebar` on the right.

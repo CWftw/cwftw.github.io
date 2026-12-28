@@ -7,8 +7,8 @@ permalink:        pretty
 
 # Setup
 title:            Colin Willson
-tagline:          'Android Developer'
-description:      'Android Developer'
+tagline:          'Mobile Developer'
+description:      'Mobile Developer'
 url:              http://CWftw.me
 baseurl:          /
 
@@ -16,9 +16,6 @@ author:
   twitter:        CWftw
   name:           'Colin Willson'
   url:            http://CWftw.me
-
-paginate:         5
-paginate_path:    "/blog/page:num"
 
 # Custom vars
 version:          2.1.0
