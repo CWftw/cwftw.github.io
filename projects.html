@@ -1,30 +1,18 @@
 ---
-layout: default
+layout: null
 title: Projects
-custom_css: "projects.css"
+sitemap: false
 ---
-
-<div class="posts">
-    <div class="post">
-        <h1 class="post-title">
-            {{ page.title }}
-        </h1>
-		
-		<h3 id="ants-go-marching">Ants Go Marching</h3>
-        <p>A puzzle game about getting a hungry column of ants to the cake. Draw scent trails, build bridges and towers out of ants, and keep the marching band together through seven levels, from the picnic blanket to the kid's bedroom. Made with <a href="https://godotengine.org/" target="_blank">Godot</a>. Coming to iPhone and iPad.</p>
-        <img src="/public/images/projects/ants-go-marching.jpg" alt="Ants Go Marching: ants carrying instruments march across a picnic to a slice of cake" />
-
-        <h3 id="parachute-plunder">Parachute Plunder</h3>
-        <p>A multiplayer battle between plastic toy soldiers hanging from stolen parachutes. Drop on a rival, grab their canopies and fly off with the biggest bunch in the sky, online or offline against bots. Made with <a href="https://godotengine.org/" target="_blank">Godot</a>. <a href="https://parachuteplunder.com/" target="_blank">Play it in your browser</a>.</p>
-        <img src="/public/images/projects/parachute-plunder.jpg" alt="Parachute Plunder: pixel-art toy soldiers hanging from bunches of patterned parachutes" />
-
-        <h3 id="clocked">Clocked</h3>
-        <p>Shows how long a game takes to finish next to how well it reviewed, so you can pick one that fits the time you have. Connect your Steam or Epic Games library, or paste in a list, to sort out your backlog. Made with <a href="https://flutter.dev/" target="_blank">Flutter</a>. Coming to iPhone and iPad.</p>
-        <img src="/public/images/projects/clocked.jpg" alt="Clocked: game completion times and review scores on two phones" />
-
-        <h3>SixSigma Game Store</h3>
-        <p>A fully featured ASP.NET MVC game store. Features include: user profiles, wishlist, friends list, events, reports, order management, game import and checkout. Game information for import is provided by <a href="http://thegamesdb.net/" target="_blank">TheGamesDB</a> API. Payments are processed using <a href="https://stripe.com/ca" target="_blank">Stripe</a>.</p>
-        <img src="/public/images/projects/gamestore_home.png" alt="Game Store Home Page" />
-        <img src="/public/images/projects/gamestore_wishlist.png" alt="Game Store Wishlist Page"/>
-    </div>
-</div>
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8">
+  <title>Projects &middot; {{ site.title }}</title>
+  <link rel="canonical" href="{{ "/" | relative_url }}">
+  <meta http-equiv="refresh" content="0; url={{ "/" | relative_url }}">
+  <script>location.replace("{{ "/" | relative_url }}" + location.hash)</script>
+</head>
+<body>
+  <p>Projects are now on the <a href="{{ "/" | relative_url }}">home page</a>.</p>
+</body>
+</html>
