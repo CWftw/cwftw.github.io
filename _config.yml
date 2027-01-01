@@ -26,6 +26,9 @@ social:
     - https://x.com/CWftw
     - https://www.linkedin.com/in/colinwillson/
 
+# Google Analytics, only on the published site
+google_analytics: G-ZYQD5LWLXC
+
 google_site_verification: DGYTaEKlzIPYkA12p7B2SM1uqsTKvHANwLC4Z0EDXdo
 
 defaults:
