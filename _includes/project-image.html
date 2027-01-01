@@ -1,0 +1,11 @@
+{%- comment -%}
+  WebP in two sizes, with a JPEG for browsers that can't show WebP.
+  name: file name in public/images/projects. alt: description.
+  large: width of the big WebP (default 1440). lazy: set to false for the first image on a page.
+{%- endcomment -%}
+{%- assign base = "/public/images/projects/" | append: include.name | relative_url -%}
+{%- assign large = include.large | default: 1440 -%}
+<picture>
+            <source type="image/webp" srcset="{{ base }}-720.webp 720w, {{ base }}-{{ large }}.webp {{ large }}w" sizes="(min-width: 80em) 720px, (min-width: 48em) 50vw, calc(100vw - 2rem)">
+            <img src="{{ base }}.jpg" width="1200" height="675" alt="{{ include.alt }}"{% unless include.lazy == false %} loading="lazy"{% endunless %}>
+        </picture>

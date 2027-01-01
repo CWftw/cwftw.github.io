@@ -1,8 +1,7 @@
 ---
 layout: default
 title: Contact
-custom_css: "contact.css"
-custom_js: "contact.js"
+description: "Get in touch with Colin Willson"
 ---
 
 <div class="posts">
@@ -13,31 +12,21 @@ custom_js: "contact.js"
 
         <p>Questions about my work are welcome here. For help with one of my apps, see <a href="/support/">Support</a>. You can also email <a href="mailto:Colin@CWftw.me">Colin@CWftw.me</a>.</p>
 
-        <form method="post" action="https://formspree.io/Colin@CWftw.me" onsubmit="return validate();">
-            <input type="hidden" name="_subject" value="CWftw.me: New Contact Submission!" />
-            <input type="hidden" name="_next" value="http://CWftw.me/thanks/" />
+        <form class="contact-form" method="post" action="{{ site.contact_form }}">
+            <input type="hidden" name="subject" value="CWftw.me: New Contact Submission!">
+            <input type="hidden" name="_next" value="{{ "/thanks/" | absolute_url }}">
+            <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-            <div>
-                <label for="name">Name:</label>
-                <input id="name" type="text" name="name" />
-                <span class="required">*</span>
-            </div>
+            <label for="name">Name</label>
+            <input id="name" type="text" name="name" autocomplete="name" required>
 
-            <div>
-                <label for="email">Email:</label>
-                <input id="email" type="email" name="_replyto" />
-                <span class="required">*</span>
-            </div>
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" autocomplete="email" required>
 
-            <div>
-                <label for="body">Message:</label>
-                <textarea id="body" name="body" rows="10"></textarea>
-                <span class="required">*</span>
-            </div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="8" required></textarea>
 
-            <div class="button">
-                <button type="submit">Send</button>
-            </div>
+            <button type="submit">Send</button>
         </form>
     </div>
 </div>

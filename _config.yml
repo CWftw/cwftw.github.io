@@ -1,40 +1,47 @@
-# Dependencies
-markdown:         kramdown
-highlighter:      rouge
-
-# Permalinks
+# Site
+title:            Colin Willson
+tagline:          Mobile Developer
+description:      Apps and games by Colin Willson
+url:              https://cwftw.me
 permalink:        pretty
 
-# Setup
-title:            Colin Willson
-tagline:          'Mobile Developer'
-description:      'Mobile Developer'
-url:              http://CWftw.me
-baseurl:          /
-
 author:
+  name:           Colin Willson
+  url:            https://cwftw.me
   twitter:        CWftw
-  name:           'Colin Willson'
-  url:            http://CWftw.me
 
-# Custom vars
-version:          2.1.0
+linkedin:         https://www.linkedin.com/in/colinwillson/
 
-github:
-  repo:           https://github.com/CWftw/cwftw.github.io
+# Where the contact form is sent
+contact_form:     https://formspree.io/Colin@CWftw.me
+
+# Search and link previews (jekyll-seo-tag)
+twitter:
+  username:       CWftw
+  card:           summary_large_image
 
 social:
   name:           Colin Willson
   links:
-    - https://twitter.com/CWftw
-    - https://ca.linkedin.com/in/colinwillson/
-  linkedin:       https://ca.linkedin.com/in/colinwillson/
-
-twitter:
-  username: CWftw
-  card: summary
+    - https://x.com/CWftw
+    - https://www.linkedin.com/in/colinwillson/
 
 google_site_verification: DGYTaEKlzIPYkA12p7B2SM1uqsTKvHANwLC4Z0EDXdo
 
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path:     /public/images/share.jpg
+        width:    1200
+        height:   630
+        alt:      "Colin Willson, Mobile Developer, with pictures of Rave, Ants Go Marching, Parachute Plunder and Clocked"
+
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - LICENSE.md

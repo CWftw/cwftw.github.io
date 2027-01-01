@@ -1,0 +1,275 @@
+/*
+ * Based on Poole and Hyde by @mdo, released under the MIT license.
+ * https://github.com/poole/hyde
+ */
+
+/* Fonts: Latin subsets of Abril Fatface and PT Sans (SIL Open Font License) */
+
+@font-face {
+  font-family: "Abril Fatface";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/abril-fatface.woff2") format("woff2");
+}
+@font-face {
+  font-family: "PT Sans";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/pt-sans.woff2") format("woff2");
+}
+@font-face {
+  font-family: "PT Sans";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/pt-sans-bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "PT Sans";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/pt-sans-italic.woff2") format("woff2");
+}
+
+
+/* Base */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+@media (min-width: 38em) {
+  html {
+    font-size: 20px;
+  }
+}
+@media (min-width: 48em) {
+  html {
+    font-size: 16px;
+  }
+}
+@media (min-width: 58em) {
+  html {
+    font-size: 20px;
+  }
+}
+
+body {
+  color: #515151;
+  background-color: #fff;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+a {
+  color: #268bd2;
+  text-decoration: none;
+}
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+h1, h2, h3, h4 {
+  margin-bottom: .5rem;
+  font-weight: bold;
+  line-height: 1.25;
+  color: #313131;
+}
+h1 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+h2 {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+}
+h3 {
+  margin-top: 1.5rem;
+  font-size: 1.25rem;
+}
+h4 {
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+p,
+ul {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+strong {
+  color: #303030;
+}
+
+hr {
+  margin: 1.5rem 0;
+  border: 0;
+  border-top: 1px solid #eee;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 1rem;
+  border-radius: 5px;
+}
+
+.lead {
+  font-size: 1.25rem;
+}
+
+
+/* Layout */
+
+.container {
+  max-width: 38rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.content {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+@media (min-width: 48em) {
+  .content {
+    margin-left: 20rem;
+    margin-right: 2rem;
+  }
+}
+@media (min-width: 64em) {
+  .content {
+    margin-left: 22rem;
+    margin-right: 4rem;
+  }
+}
+
+.post {
+  margin-bottom: 4em;
+}
+
+
+/* Sidebar: above the content on phones, beside it on wider screens */
+
+.sidebar {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: rgba(255, 255, 255, .5);
+  background-color: #202020;
+}
+.sidebar a {
+  color: #fff;
+}
+.sidebar-about h1 {
+  font-family: "Abril Fatface", serif;
+  font-weight: 400;
+  font-size: 2.5rem;
+}
+@media (min-width: 38em) {
+  .sidebar-about h1 {
+    font-size: 3.25rem;
+  }
+}
+.sidebar-nav {
+  margin-bottom: 1rem;
+}
+.sidebar-nav-item {
+  display: block;
+  line-height: 1.75;
+}
+.sidebar-nav-item.active {
+  font-weight: bold;
+}
+@media (min-width: 48em) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 18rem;
+    text-align: left;
+  }
+  .sidebar-sticky {
+    position: absolute;
+    right: 1rem;
+    bottom: 1rem;
+    left: 1rem;
+  }
+}
+
+
+/* Contact form */
+
+.contact-form label {
+  display: block;
+  margin-bottom: .25rem;
+  font-weight: bold;
+  color: #313131;
+}
+.contact-form input,
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: .5rem .75rem;
+  font: inherit;
+  color: #313131;
+  background-color: #fff;
+  border: 1px solid #8c8c8c;
+  border-radius: 5px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.contact-form textarea {
+  min-height: 10rem;
+  resize: vertical;
+}
+.contact-form button {
+  padding: .5rem 1.5rem;
+  font: inherit;
+  font-weight: bold;
+  color: #fff;
+  background-color: #202020;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background-color: #404040;
+}
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form button:focus {
+  outline: 2px solid #268bd2;
+  outline-offset: 1px;
+}
+.contact-form .trap {
+  display: none;
+}
+
+
+/* Footer */
+
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+  color: #767676;
+  font-size: .8rem;
+}

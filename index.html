@@ -2,7 +2,6 @@
 layout: default
 title: Apps and Games
 description: "Apps and games by Colin Willson: Rave, Ants Go Marching, Parachute Plunder and Clocked"
-custom_css: "projects.css"
 ---
 
 <div class="posts">
@@ -15,20 +14,20 @@ custom_css: "projects.css"
 
         <h2 id="rave">Rave</h2>
         <p><a href="https://rave.io/" target="_blank">Rave</a> is an app for watching together when you're apart, and I work on its Android and iOS apps. Start a watch party, invite your friends, and the video stays in sync for everyone while you talk about it. It works with services such as Netflix, YouTube, Prime Video, Disney+ and HBO Max.</p>
-        <img src="/public/images/projects/rave.jpg" alt="Rave logo over a blurred, colourful background" />
+        {% include project-image.html name="rave" large=1200 lazy=false alt="Rave logo over a blurred, colourful background" %}
 
         <h2 id="personal-projects">Personal Projects</h2>
 
         <h3 id="ants-go-marching">Ants Go Marching</h3>
         <p>A puzzle game about getting a hungry column of ants to the cake. Draw scent trails, build bridges and towers out of ants, and keep the marching band together through seven levels, from the picnic blanket to the kid's bedroom. Made with <a href="https://godotengine.org/" target="_blank">Godot</a>. Coming to iPhone and iPad.</p>
-        <img src="/public/images/projects/ants-go-marching.jpg" alt="Ants Go Marching: ants carrying instruments march across a picnic to a slice of cake" />
+        {% include project-image.html name="ants-go-marching" alt="Ants Go Marching: ants carrying instruments march across a picnic to a slice of cake" %}
 
         <h3 id="parachute-plunder">Parachute Plunder</h3>
         <p>A multiplayer battle between plastic toy soldiers hanging from stolen parachutes. Drop on a rival, grab their canopies and fly off with the biggest bunch in the sky, online or offline against bots. Made with <a href="https://godotengine.org/" target="_blank">Godot</a>. <a href="https://parachuteplunder.com/" target="_blank">Play it in your browser</a>.</p>
-        <img src="/public/images/projects/parachute-plunder.jpg" alt="Parachute Plunder: pixel-art toy soldiers hanging from bunches of patterned parachutes" />
+        {% include project-image.html name="parachute-plunder" alt="Parachute Plunder: pixel-art toy soldiers hanging from bunches of patterned parachutes" %}
 
         <h3 id="clocked">Clocked</h3>
         <p>Shows how long a game takes to finish next to how well it reviewed, so you can pick one that fits the time you have. Connect your Steam or Epic Games library, or paste in a list, to sort out your backlog. Made with <a href="https://flutter.dev/" target="_blank">Flutter</a>. Coming to iPhone and iPad.</p>
-        <img src="/public/images/projects/clocked.jpg" alt="Clocked: game completion times and review scores on two phones" />
+        {% include project-image.html name="clocked" alt="Clocked: game completion times and review scores on two phones" %}
     </div>
 </div>
